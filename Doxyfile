@@ -1,0 +1,6 @@
+PROJECT_NAME           = "DeliverEats"
+INPUT                  = src include
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
